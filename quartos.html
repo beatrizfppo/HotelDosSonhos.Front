@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel dos Sonhos - Quartos</title>
+    <link rel="stylesheet" href="quartos.css">
+</head>
+<body>
+
+    <nav>
+        <h1>Hotel dos Sonhos</h1>
+        <button class="trocaPagina"><a href="hoteis.html">Hoteis</a></button>
+    </nav>
+
+    <main>
+        <form id="quartoPost">
+            <fieldset>
+                <legend>Cadastrar Quarto</legend>
+
+                <label for="">Hotel:</label> 
+                <select name="hotel" id="hotel"></select>
+    
+                <label for="">Tipo: </label>
+                <input type="text" id="tipo">
+    
+                <label for="">Preço: </label>
+                <input type="text" id="preco">
+    
+                <button type="submit" id="btnCadastrarQuarto">Cadastrar quarto</button>
+    
+            </fieldset>
+        </form>
+    
+        <section class="cards" id="cards"></section>
+    </main>
+
+    
+
+
+    
+    
+
+    <script src="quartos.js"></script>
+    
+</body>
+</html>

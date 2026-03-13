@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #D9CCC1;
+    color: #0D0907;
+    padding: 0 75px;
+}
+
+h1 {
+    color: #735E51;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.trocaPagina {
+    background-color: #735E51;
+    color: #D9CCC1;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    font-size: large;
+}
+
+.trocaPagina:hover {
+    background-color: #40271E;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    gap: 50px;
+}
+
+form {
+    background-color: #40271E;
+    color: #D9CCC1;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 8px;
+}
+
+#btnCadastrarQuarto {
+    background-color: #A68F81;
+    padding: 10px;
+    border: none;
+    border-radius: 16px;
+}
+
+#btnCadastrarQuarto:hover {
+    background-color: #D9CCC1;
+    color: #40271E;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid #40271E;
+    border-radius: 16px;
+    padding: 10px;
+    background-color: #A68F81;
+    color: #0D0907;
+    cursor: pointer;
+}
